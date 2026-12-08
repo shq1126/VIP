@@ -1,0 +1,26 @@
+# NAME: Muse
+# AUTHOR: 小胖 (for 老板)
+# UPDATED: 2026-12-08
+# NOTE: blackmatrix7 那套里没有 Muse 的单项规则，这个是按 ck629 完整配置 + Meta Muse 分流文章里出现的域名拼的，Shadowrocket 远程规则集格式，策略选代理
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 6
+# DOMAIN-KEYWORD: 1
+# TOTAL: 9
+
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+
+DOMAIN-SUFFIX,muse.ai
+
+DOMAIN-SUFFIX,museai.com
+
+DOMAIN-SUFFIX,meta.ai
+
+DOMAIN-SUFFIX,meta.com
+
+DOMAIN-SUFFIX,metaaivm.com
+
+DOMAIN-SUFFIX,fbcdn.net
+
+DOMAIN-KEYWORD,muse-spark
